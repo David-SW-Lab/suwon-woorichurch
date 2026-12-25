@@ -1,0 +1,21 @@
+:root{--bg:#fffdf6;--ink:#2b1710;--soil:#3b2117;--sun:#f6c445;--leaf:#17492f;--fruit:#c9401a;--head:Hahmlet,"Noto Serif KR",serif}
+body{background:var(--bg);color:var(--ink);font-family:"Gowun Dodum","Malgun Gothic",sans-serif}
+h1,h2,h3{font-family:var(--head);font-weight:800}
+header{background:var(--sun)}nav a{color:var(--ink)}
+.hero{background:linear-gradient(var(--sun) 0 60%,var(--soil) 60%);padding-block:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);height:min(88vh,800px);min-height:600px}
+.say{height:60%;display:flex;flex-direction:column;justify-content:center;padding-block:12px}
+.year{font-size:18px;margin:0 0 10px}h1{font-size:clamp(36px,5.2vw,68px);line-height:1.22;margin:0}
+.tree{height:100%;width:100%;overflow:visible}
+.next{margin-top:26px}.next a{background:var(--ink);color:#fff}
+.soil{background:var(--soil);color:#fbeedd}.soil .btn{background:var(--sun);color:var(--ink)}
+.latest button{background:#5a3423;color:#fff}.latest .go{background:var(--sun);color:var(--ink)}
+.videos button{background:transparent;color:inherit;border-top:1px solid #8a5b41;border-radius:0;padding-inline:0}
+.videos button:hover{color:var(--sun)}
+.filters button{color:#fbeedd;border-color:#8a5b41}.filters [aria-pressed=true]{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.fruit{background:var(--fruit);color:#fff}
+.leaf{background:var(--leaf);color:#fff}.times li{border-color:#4b8a64}.times .on{color:var(--sun)}
+.sun{background:var(--sun)}.btn{background:var(--ink);color:#fff}
+.vision h3{color:var(--fruit)}.gospel details{border-color:#d9c7ac}
+footer{background:var(--soil);color:#fbeedd}
+@media(max-width:760px){.hero{background:linear-gradient(var(--sun) 0 72%,var(--soil) 72%)}.hero .in{display:flex;flex-direction:column;height:auto;min-height:0}.say{height:auto;padding-block:28px 0}.hero{background:var(--sun)}.tree{height:auto;margin-top:-8px;position:relative;z-index:1}.hero{background:linear-gradient(to top,var(--soil) 0 calc((100vw - 32px)*.41),var(--sun) calc((100vw - 32px)*.41))}}
