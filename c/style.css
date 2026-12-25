@@ -1,7 +1,8 @@
 :root{--bg:#fff;--ink:#1b1a19;--clay:#9c3a22;--stone:#ece8e2;--head:"Gothic A1","Malgun Gothic",sans-serif}
 body{background:var(--bg);color:var(--ink);font-family:"Gothic A1","Malgun Gothic",sans-serif}
 h1,h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.045em}
-.hero{padding:0;color:#fff;background:#1b1a19}.hero>img{width:100%;height:min(38vw,66vh);min-height:300px;object-fit:cover;object-position:50% 62%}
+.hero{padding:0;color:#fff;background:#1b1a19}.pic{position:relative;overflow:hidden}.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b1a1926 45%,#1b1a19 100%)}
+.pic img{filter:saturate(.35) brightness(.66) blur(clamp(1px,.18vw,3.5px));transform:scale(1.03);width:100%;height:min(38vw,66vh);min-height:300px;object-fit:cover;object-position:50% 62%}
 .card{padding:clamp(22px,2.6vw,38px) max(5vw,16px) clamp(28px,3.4vw,48px)}.card h1,.card p{max-width:1200px;margin-inline:auto}.card .next{max-width:1200px;margin:auto}
 .card h1 span{display:inline-block}
 h1{font-size:clamp(35px,5vw,66px);line-height:1.22;margin:0}.card p{margin-block:10px 20px;font-size:18px}
@@ -13,4 +14,4 @@ h1{font-size:clamp(35px,5vw,66px);line-height:1.22;margin:0}.card p{margin-block
 .latest button{border-color:var(--ink)}.latest .go{background:var(--clay);color:#fff}
 .videos button{border-color:#c9c3b9}.videos button:hover .ref{color:var(--clay)}
 .gospel details{border-color:#d8d3cb}footer{background:var(--ink);color:#fff}
-@media(max-width:760px){.hero>img{height:auto;min-height:0;aspect-ratio:4/3}}
+@media(max-width:760px){.pic img{height:auto;min-height:0;aspect-ratio:4/3}}
