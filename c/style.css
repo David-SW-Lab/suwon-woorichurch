@@ -2,7 +2,7 @@
 body{background:var(--bg);color:var(--ink);font-family:"Gothic A1","Malgun Gothic",sans-serif}
 h1,h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.045em}
 .hero{padding:0;color:#fff;background:#1b1a19}.pic{position:relative;overflow:hidden}.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b1a1926 45%,#1b1a19 100%)}
-.pic img{filter:saturate(.35) brightness(.66) blur(clamp(1px,.18vw,3.5px));transform:scale(1.03);width:100%;height:min(38vw,66vh);min-height:300px;object-fit:cover;object-position:50% 62%}
+.pic img{filter:saturate(.3) brightness(.5) blur(.7px);transform:scale(1.01);width:100%;height:min(38vw,66vh);min-height:300px;object-fit:cover;object-position:50% 62%}
 .card{padding:clamp(22px,2.6vw,38px) max(5vw,16px) clamp(28px,3.4vw,48px)}.card h1,.card p{max-width:1200px;margin-inline:auto}.card .next{max-width:1200px;margin:auto}
 .card h1 span{display:inline-block}
 h1{font-size:clamp(35px,5vw,66px);line-height:1.22;margin:0}.card p{margin-block:10px 20px;font-size:18px}
