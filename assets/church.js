@@ -109,9 +109,9 @@
     $('.latest').replaceChildren(a);
   });
 
-  // ---- 사진 (photos 폴더) ----
+  // ---- 사진 (photos 폴더에서 최근 3장) ----
   fetch('../data/photos.json', { cache: 'no-cache' }).then(r => r.json()).then(list => {
-    const items = list.slice(0, 12).map(name => {
+    const items = list.slice(0, 3).map(name => {
       const fig = el('figure'), img = el('img');
       const caption = name.replace(/\.[^.]+$/, '').replace(/^\d{4}-\d\d-\d\d\s*/, '');
       img.src = '../photos/' + encodeURIComponent(name);
@@ -121,8 +121,6 @@
       if (caption) fig.append(el('figcaption', '', caption));
       return fig;
     });
-    // 시안 단계에서만: 사진이 적을 때 들어갈 자리를 보여 줍니다
-    while (items.length < 5) items.push(el('div', 'slot', '밴드 사진이 들어갈 자리'));
     $('.photos').replaceChildren(...items);
   }).catch(() => {});
 }
