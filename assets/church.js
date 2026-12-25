@@ -74,7 +74,7 @@
     return b;
   };
 
-  fetch('../data/videos.json').then(r => { if (!r.ok) throw r.status; return r.json(); }).then(raw => {
+  fetch('../data/videos.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(raw => {
     const all = raw.map(parse), box = $('.videos'), max = +box.dataset.max;
     if (!all.length) throw 'empty';
     $('.latest').replaceChildren(card(all[0], true));
@@ -96,7 +96,7 @@
   });
 
   // ---- 사진 (photos 폴더) ----
-  fetch('../data/photos.json').then(r => r.json()).then(list => {
+  fetch('../data/photos.json', { cache: 'no-cache' }).then(r => r.json()).then(list => {
     const items = list.slice(0, 12).map(name => {
       const fig = el('figure'), img = el('img');
       const caption = name.replace(/\.[^.]+$/, '').replace(/^\d{4}-\d\d-\d\d\s*/, '');
