@@ -8,6 +8,7 @@ h1{font-size:clamp(28px,3.9vw,52px);line-height:1.35;margin:0 0 clamp(22px,2.6vw
 .glass{position:absolute;inset:0;width:100%;height:100%}
 .plate .latest{position:relative;width:min(100%,460px);margin:0}
 .plate .latest button{background:var(--deep);border:0;padding:26px 30px 6px 0}
+.plate .latest button{grid-template-columns:minmax(0,1fr);gap:18px}.stage .videos button{grid-template-columns:128px minmax(0,1fr);gap:14px}
 .latest .go{background:var(--mint);color:var(--deep)}
 aside h2{font-size:22px;margin:0 0 6px}
 .videos{grid-template-columns:minmax(0,1fr)!important;gap:0!important;margin:0!important}

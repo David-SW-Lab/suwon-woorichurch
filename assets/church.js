@@ -47,7 +47,8 @@
     const t = v.title.match(/\((\d\d)\.(\d{1,2})\.(\d{1,2})\)/);
     const date = t ? `${+t[2]}월 ${+t[3]}일`
       : new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', month: 'long', day: 'numeric' }).format(new Date(v.published));
-    return { id: v.id, kind: kind || '설교', ref: rest[0] || v.title, topic: rest[1] || '', date };
+    const thumb = v.thumb || `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`;
+    return { id: v.id, thumb, big: v.big || thumb, kind: kind || '설교', ref: rest[0] || v.title, topic: rest[1] || '', date };
   };
   const dlg = $('#player');
   const play = v => {
@@ -67,9 +68,16 @@
   const card = (v, big) => {
     const b = el('button');
     b.type = 'button';
-    b.append(el('small', '', `${v.date} ${v.kind}`), el('span', 'ref', v.ref));
-    if (v.topic) b.append(el('span', '', v.topic));
-    if (big) b.append(el('br'), el('span', 'go', '영상 보기'));
+    const th = el('span', 'th'), tx = el('span', 'tx'), img = el('img');
+    img.src = big ? v.big : v.thumb;
+    img.alt = '';
+    if (!big) img.loading = 'lazy';
+    img.onerror = () => img.remove();
+    th.append(img);
+    tx.append(el('small', '', `${v.date} ${v.kind}`), el('span', 'ref', v.ref));
+    if (v.topic) tx.append(el('span', '', v.topic));
+    if (big) tx.append(el('span', 'go', '영상 보기'));
+    b.append(th, tx);
     b.onclick = () => play(v);
     return b;
   };
