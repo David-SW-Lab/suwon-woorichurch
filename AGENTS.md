@@ -15,8 +15,9 @@
 
 | 바꿀 내용 | 파일 |
 |---|---|
-| 글, 교회 소개 | `a/index.html`, `b/index.html`, `c/index.html`, `d/index.html` |
+| 글, 교회 소개 | `a/index.html`, `b/index.html`, `c/index.html`, `d/index.html`, `e/index.html` |
 | 시안별 색과 글꼴 | 각 폴더의 `style.css` |
+| 시안 5의 3D 장면 | `e/journey.js` 카메라 길과 장면 순서, `e/entrance.js` 교회 입구, `e/city.js` 동네, `e/word.js` 예배당·성경·십자가, `e/tree.js` 하늘과 나무. `e/lib/three.js` 는 3D 라이브러리라 고치지 않습니다 |
 | 공통 모양 | `assets/base.css` |
 | 예배 시간 | 네 `index.html` 의 `.times` 와 `assets/church.js` 의 `SERVICES` 를 함께 |
 | 사진 | `photos/` 에 `2026-12-25 설명.jpg` 형식으로 추가 |

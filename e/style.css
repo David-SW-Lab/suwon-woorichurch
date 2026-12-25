@@ -1,0 +1,61 @@
+:root{--navy:#0a0c33;--ink:#15163a;--warm:#ffc583;--blue:#2436a6;--paper:#f7f6f3;--line:#d5d5df;--head:"Gothic A1","Malgun Gothic",sans-serif}
+html{background:var(--navy)}
+body{background:var(--paper);color:var(--ink);font-family:"Gothic A1","Malgun Gothic",sans-serif}
+h1,h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.04em}
+.draft{position:relative;z-index:9}
+header{position:sticky;top:0;z-index:8;height:72px;margin-bottom:-72px;color:#fff;transition:background .4s,color .4s;flex-wrap:nowrap}
+header .logo img{filter:brightness(0) invert(1);transition:filter .4s}
+.bright header{color:var(--ink)}.bright header .logo img,.past header .logo img{filter:none}
+.past header{background:var(--paper);color:var(--ink);box-shadow:0 1px var(--line)}
+section[id]{scroll-margin-top:60px}
+
+#journey{height:1150vh;background:var(--navy)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:#fff;background:linear-gradient(#070830,#171b57 70%,#4a3350)}
+#view{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.4s}.ready #view{opacity:1}
+#veil,.tint{position:absolute;inset:0;pointer-events:none}#veil{opacity:0}
+.tint{background:linear-gradient(270deg,#07093099,#07093000 16%),radial-gradient(ellipse 62% 62% at 12% 80%,#070930d8,#070930a0 48%,#07093000);}.tint::after{content:"";position:absolute;inset:0;opacity:0;transition:opacity .6s;background:radial-gradient(ellipse 62% 62% at 12% 80%,#f6f4ecd0,#f6f4ec90 48%,#f6f4ec00)}.bright .tint{background:none}.bright .tint::after{opacity:1}
+.ch{position:absolute;left:max(5vw,16px);bottom:clamp(96px,15vh,170px);width:min(620px,88vw);padding:0;opacity:0;visibility:hidden;transition:color .5s}
+#c0{opacity:1;visibility:visible}
+.ch h1{font-size:clamp(46px,7.4vw,112px);line-height:1.08;margin:0 0 20px;letter-spacing:-.055em}
+.ch h2{font-size:clamp(33px,4.5vw,66px);line-height:1.22;margin:0 0 20px}
+.ch p{font-size:clamp(18px,1.5vw,22px);line-height:1.7;margin:0;max-width:30em}
+.ch blockquote{font-family:"Gowun Batang","Batang",serif;font-weight:700;font-size:clamp(22px,2.15vw,36px);line-height:1.72;letter-spacing:-.02em;margin:0;text-wrap:pretty}
+.ch cite{display:block;font:600 clamp(17px,1.25vw,20px)/1.6 var(--head);letter-spacing:0;margin-top:14px}
+.bright .ch{color:#14245c}
+.ch .act{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;margin-top:30px}
+.act button,.ch .next a{border:0;border-radius:99px;background:var(--warm);color:#1b1230;font-weight:800;min-height:54px;padding:8px 30px;font-size:18px}
+.act a{color:#fff;font-weight:600;min-height:44px;display:flex;align-items:center;text-underline-offset:6px}
+.ch .next{margin-top:28px}
+#steps{position:absolute;right:max(3vw,14px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:0}
+#steps a{min-height:44px;justify-content:flex-end;gap:12px;font-size:16px;font-weight:600;opacity:.75;text-decoration:none}
+#steps a::after{content:"";width:9px;height:9px;border-radius:50%;border:2px solid;flex:none}
+#steps [aria-current]{opacity:1;font-weight:800}#steps [aria-current]::after{background:currentColor;box-shadow:0 0 14px var(--warm)}
+#play[hidden]{display:none}
+#play{position:absolute;right:max(3vw,14px);bottom:60px;border:1.5px solid;border-radius:99px;background:#0a0c3366;color:#fff;min-height:46px;padding:4px 22px;font-weight:600}
+.bright #steps{color:#14245c}.bright #play{background:#ffffffa0;color:#14245c}
+
+/* 3D를 쓸 수 없는 기기에서는 글만 차례로 보여 줍니다 */
+.flat #journey{height:auto}.flat .stage{position:static;height:auto;padding:110px 0 60px}
+.flat .ch{position:static;opacity:1!important;visibility:visible!important;transform:none;margin:0 auto 80px;color:#fff}
+.flat .tint,.flat #steps,.flat #play,.flat #view,.flat #start{display:none}
+
+.btn{background:var(--blue);color:#fff;border-radius:99px}
+#worship .times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,3vw,44px);margin-top:30px}
+#worship .times li{display:block;border:0;border-top:3px solid;padding:18px 0 0}
+#worship time{display:block;font:800 clamp(22px,4.4vw,58px)/1.25 var(--head);letter-spacing:-.05em}
+#worship .on{color:var(--blue)}
+#word{background:var(--navy);color:#fff}#word .btn{background:#fff;color:var(--navy)}
+.latest .go{background:var(--warm);color:#1b1230;border-radius:99px}
+.latest button{border-color:#ffffff55}.videos button{border-color:#ffffff33}.latest .ref,.videos .ref{font-weight:800}
+.gospel details{border-color:var(--line)}.gospel summary b{font-weight:800}
+#way{background:#e9ebf5}footer{background:var(--navy);color:#fff}
+@media(max-width:760px){
+header{height:auto;flex-wrap:wrap;margin-bottom:-104px;padding-block:10px}
+.tint{background:linear-gradient(#07093000 26%,#070930d8 62%)}
+.tint::after{background:linear-gradient(#f6f4ec00 44%,#f6f4ecd9 68%)}
+.ch{bottom:122px;width:auto;right:52px}
+#steps{right:2px}#steps a{width:44px;justify-content:center}
+#steps span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#play{bottom:56px}section[id]{scroll-margin-top:110px}
+}
+@media(prefers-reduced-motion:reduce){#view,.ch,header{transition:none}}
