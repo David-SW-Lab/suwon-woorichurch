@@ -18,9 +18,9 @@ nav a{color:inherit;text-decoration:none;min-height:44px;display:flex;align-item
 .videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px);margin-bottom:36px}
 .videos button{display:block;text-align:left;background:none;color:inherit;border:0;border-top:1px solid;padding:18px 0}.videos .ref{display:block;font:600 21px/1.4 var(--head);letter-spacing:-.02em}.videos small,.latest small{font-size:15px}
 .photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
-.photos figure{margin:0;position:relative;aspect-ratio:1}.photos figure:first-child{grid-column:span 2;grid-row:span 2}
+.photos figure{margin:0;position:relative;aspect-ratio:4/3;overflow:hidden}.photos figure:first-child{grid-column:span 2;grid-row:span 2}
 .photos img{width:100%;height:100%;object-fit:cover}.photos figcaption{position:absolute;inset:auto 0 0;background:linear-gradient(#0000,#000b);color:#fff;padding:28px 16px 12px;font-size:15px}
-.photos .slot{aspect-ratio:1;background:color-mix(in srgb,currentColor 8%,transparent);display:grid;place-items:center;text-align:center;font-size:14px;padding:8px}
+.photos .slot{aspect-ratio:4/3;background:color-mix(in srgb,currentColor 8%,transparent);display:grid;place-items:center;text-align:center;font-size:14px;padding:8px}
 .vision article+article{margin-top:30px}.greet p{font-size:18px}.vision h3{margin:0 0 4px;font-size:21px}.vision p{margin:0}.greet p:first-of-type{margin-top:0}.sign{font-weight:700}
 .gh{font-size:26px;margin:72px 0 14px}.gospel details{border-top:1px solid}.gospel summary{display:flex;flex-wrap:wrap;gap:0 18px;padding:13px 0;cursor:pointer;list-style:none}.gospel summary b{font:600 20px/1.6 var(--head);width:3em}.gospel summary::after{content:'+';margin-left:auto;font-size:24px;line-height:1.3}.gospel [open] summary::after{content:'−'}.gospel p{margin:0 0 18px}
 .addr{font-size:20px}.map{width:100%;height:340px;border:0}
