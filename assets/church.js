@@ -1,4 +1,4 @@
-// 세 시안이 함께 쓰는 코드: 유튜브 목록, 다음 예배 안내, 사진
+// 네 시안이 함께 쓰는 코드: 유튜브 목록, 다음 예배 안내, 사진
 {
   const CHANNEL = 'https://www.youtube.com/@suwonwoori';
   const SERVICES = [ // 요일(0=일), 시작 시각(분), 이름

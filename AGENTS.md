@@ -15,10 +15,10 @@
 
 | 바꿀 내용 | 파일 |
 |---|---|
-| 글, 표어, 교회 소개 | `a/index.html`, `b/index.html`, `c/index.html` |
+| 글, 표어, 교회 소개 | `a/index.html`, `b/index.html`, `c/index.html`, `d/index.html` |
 | 시안별 색과 글꼴 | 각 폴더의 `style.css` |
 | 공통 모양 | `assets/base.css` |
-| 예배 시간 | 세 `index.html` 의 `.times` 와 `assets/church.js` 의 `SERVICES` 를 함께 |
+| 예배 시간 | 네 `index.html` 의 `.times` 와 `assets/church.js` 의 `SERVICES` 를 함께 |
 | 사진 | `photos/` 에 `2026-12-25 설명.jpg` 형식으로 추가 |
 | 유튜브 목록 | 고칠 필요 없음 (3시간마다 자동) |
 

@@ -2,8 +2,8 @@
 body{background:var(--bg);color:var(--ink);font-family:"Gothic A1","Malgun Gothic",sans-serif}
 h1,h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.045em}
 .hero{position:relative;padding:0;min-height:min(82vh,760px);display:flex;align-items:flex-end;color:#fff;background:#1b1a19}
-.hero>img{position:absolute;inset:0 0 auto;width:100%;height:72%;object-fit:cover;object-position:50% 58%;filter:saturate(.9)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b1a1900 30%,#1b1a19b3 52%,#1b1a19 72%)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}@media(max-width:760px){.hero>img{object-position:88% 100%}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b1a1933 20%,#1b1a19d9 85%)}
 .card{position:relative;z-index:1;width:100%;padding:0 max(5vw,16px) clamp(32px,5vw,64px)}
 h1{font-size:clamp(38px,6.6vw,88px);line-height:1.18;margin:0}.card p{margin:16px 0 24px;font-size:18px}
 .btn,.next a{background:var(--clay);color:#fff}

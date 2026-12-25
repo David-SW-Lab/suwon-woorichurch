@@ -35,7 +35,7 @@ jobs:
       - name: 공개할 파일만 모으기
         run: |
           mkdir _site
-          cp -r index.html a b c assets data photos _site/
+          cp -r index.html a b c d assets data photos _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
