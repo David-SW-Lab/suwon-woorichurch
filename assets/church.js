@@ -37,6 +37,12 @@
   showNext();
   setInterval(showNext, 60000);
 
+  // ---- 올해의 표어 (유튜브 설명란에서 가져온 data/motto.json) ----
+  fetch('../data/motto.json', { cache: 'no-cache' }).then(r => r.json()).then(m => {
+    document.querySelectorAll('[data-m]').forEach(e => { e.textContent = e.dataset.m === 'year' ? m.year : m.lines[e.dataset.m]; });
+    document.documentElement.style.setProperty('--n', Math.max(...m.lines.map(s => s.length)));
+  }).catch(() => {});
+
   // ---- 유튜브 ----
   // 채널의 제목 규칙: "수원우리교회 | 주일예배 | 본문 | (날짜)" 또는 "수원우리교회 | 본문 | 설교 제목 | 류호영 목사"
   const parse = v => {
