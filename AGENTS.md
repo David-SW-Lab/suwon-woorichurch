@@ -15,11 +15,12 @@
 
 | 바꿀 내용 | 파일 |
 |---|---|
-| 글, 교회 소개 | `a/index.html`, `b/index.html`, `c/index.html`, `d/index.html`, `e/index.html` |
-| 시안별 색과 글꼴 | 각 폴더의 `style.css` |
-| 시안 5의 3D 장면 | `e/journey.js` 카메라 길과 장면 순서, `e/entrance.js` 교회 입구, `e/city.js` 동네, `e/word.js` 예배당·성경·십자가, `e/tree.js` 하늘과 나무. `e/lib/three.js` 는 3D 라이브러리라 고치지 않습니다 |
+| 글, 교회 소개 | `index.html` |
+| 색과 글꼴 | `journey/style.css` |
+| 없는 주소 안내 | `404.html` |
+| 첫 화면의 3D 장면 | `journey/journey.js` 카메라 길과 장면 순서, `journey/entrance.js` 교회 입구, `journey/city.js` 동네, `journey/word.js` 예배당·성경·십자가, `journey/tree.js` 하늘과 나무. `journey/lib/three.js` 는 3D 라이브러리라 고치지 않습니다 |
 | 공통 모양 | `assets/base.css` |
-| 예배 시간 | 네 `index.html` 의 `.times` 와 `assets/church.js` 의 `SERVICES` 를 함께 |
+| 예배 시간 | `index.html` 의 `.times` 와 `assets/church.js` 의 `SERVICES` 를 함께 |
 | 사진 | `photos/` 에 `2026-12-25 설명.jpg` 형식으로 추가 |
 | 올해의 표어 | 유튜브 설명란의 `[2028 표어] 앞줄 / 뒷줄` 에서 자동. 사용자가 직접 바꿔 달라고 하면 `data/motto.json` |
 | 유튜브 목록 | 고칠 필요 없음 (3시간마다 자동) |

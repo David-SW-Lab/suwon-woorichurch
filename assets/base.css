@@ -4,7 +4,6 @@ img{max-width:100%;display:block}button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid #1f7ae0;outline-offset:3px}
 .in{max-width:1200px;margin:auto}section{padding:clamp(60px,9vw,128px) max(5vw,16px)}
 h2{font-size:clamp(29px,3.8vw,48px);line-height:1.28;margin:0 0 14px}.lead{margin:0 0 36px;font-size:18px}
-.draft{background:#111;color:#fff;display:flex;justify-content:space-between;gap:12px;padding:6px max(5vw,16px);font-size:14px}.draft a{color:#fff}
 header{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px)}
 .logo img{height:42px;width:auto}nav{display:flex;flex-wrap:wrap;gap:0 22px}
 nav a{color:inherit;text-decoration:none;min-height:44px;display:flex;align-items:center;font-weight:700}nav a:hover{text-decoration:underline;text-underline-offset:6px}

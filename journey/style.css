@@ -2,7 +2,6 @@
 html{background:var(--navy)}
 body{background:var(--paper);color:var(--ink);font-family:"Gothic A1","Malgun Gothic",sans-serif}
 h1,h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.04em}
-.draft{position:relative;z-index:9}
 header{position:sticky;top:0;z-index:8;height:72px;margin-bottom:-72px;color:#fff;transition:background .4s,color .4s;flex-wrap:nowrap}
 header .logo img{filter:brightness(0) invert(1);transition:filter .4s}
 .bright header{color:var(--ink)}.bright header .logo img,.past header .logo img{filter:none}
@@ -36,7 +35,7 @@ section[id]{scroll-margin-top:60px}
 
 /* 3D를 쓸 수 없는 기기에서는 글만 차례로 보여 줍니다 */
 .flat #journey{height:auto}.flat .stage{position:static;height:auto;padding:110px 0 60px}
-.flat .ch{position:static;opacity:1!important;visibility:visible!important;transform:none;margin:0 auto 80px;color:#fff}
+.flat .ch{position:static;opacity:1!important;visibility:visible!important;transform:none;width:auto;max-width:620px;margin:0 max(5vw,16px) 80px;color:#fff}
 .flat .tint,.flat #steps,.flat #play,.flat #view,.flat #start{display:none}
 
 .btn{background:var(--blue);color:#fff;border-radius:99px}
@@ -50,7 +49,7 @@ section[id]{scroll-margin-top:60px}
 .gospel details{border-color:var(--line)}.gospel summary b{font-weight:800}
 #way{background:#e9ebf5}footer{background:var(--navy);color:#fff}
 @media(max-width:760px){
-header{height:auto;flex-wrap:wrap;margin-bottom:-104px;padding-block:10px}
+header{height:auto;flex-wrap:wrap;margin-bottom:-106px;padding-block:10px}
 .tint{background:linear-gradient(#07093000 26%,#070930d8 62%)}
 .tint::after{background:linear-gradient(#f6f4ec00 44%,#f6f4ecd9 68%)}
 .ch{bottom:122px;width:auto;right:52px}

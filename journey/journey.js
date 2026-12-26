@@ -2,7 +2,7 @@
 import * as T from './lib/three.js';
 import { path, smooth, ramp, lerp, clamp } from './kit.js';
 import { makeCity } from './city.js';
-import { makeEntrance } from './entrance.js';
+import { makeEntrance } from './entrance.js?v=2';
 import { makeHall, makeCross, BIBLE_TEXT } from './word.js?v=2';
 import { makeTree } from './tree.js';
 

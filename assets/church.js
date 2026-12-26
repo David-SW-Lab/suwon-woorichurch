@@ -1,4 +1,4 @@
-// 네 시안이 함께 쓰는 코드: 유튜브 목록, 다음 예배 안내, 사진
+// 첫 화면에서 쓰는 코드: 유튜브 목록, 다음 예배 안내, 사진
 {
   const CHANNEL = 'https://www.youtube.com/@suwonwoori';
   const SERVICES = [ // 요일(0=일), 시작 시각(분), 이름
@@ -38,7 +38,7 @@
   setInterval(showNext, 60000);
 
   // ---- 올해의 표어 (유튜브 설명란에서 가져온 data/motto.json) ----
-  fetch('../data/motto.json', { cache: 'no-cache' }).then(r => r.json()).then(m => {
+  fetch('data/motto.json', { cache: 'no-cache' }).then(r => r.json()).then(m => {
     document.querySelectorAll('[data-m]').forEach(e => { e.textContent = e.dataset.m === 'year' ? m.year : m.lines[e.dataset.m]; });
     document.documentElement.style.setProperty('--n', Math.max(...m.lines.map(s => s.length)));
   }).catch(() => {});
@@ -88,7 +88,7 @@
     return b;
   };
 
-  fetch('../data/videos.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(raw => {
+  fetch('data/videos.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(raw => {
     const all = raw.map(parse), box = $('.videos'), max = +box.dataset.max;
     if (!all.length) throw 'empty';
     $('.latest').replaceChildren(card(all[0], true));
@@ -110,11 +110,11 @@
   });
 
   // ---- 사진 (photos 폴더에서 최근 3장) ----
-  fetch('../data/photos.json', { cache: 'no-cache' }).then(r => r.json()).then(list => {
+  fetch('data/photos.json', { cache: 'no-cache' }).then(r => r.json()).then(list => {
     const items = list.slice(0, 3).map(name => {
       const fig = el('figure'), img = el('img');
       const caption = name.replace(/\.[^.]+$/, '').replace(/^\d{4}-\d\d-\d\d\s*/, '');
-      img.src = '../photos/' + encodeURIComponent(name);
+      img.src = 'photos/' + encodeURIComponent(name);
       img.alt = caption;
       img.loading = 'lazy';
       fig.append(img);

@@ -8,8 +8,8 @@ export const NAME = '수원우리교회';
 export async function makeEntrance() {
   const group = new T.Group(), doors = [];
   const [buf, motto] = await Promise.all([
-    fetch('church.bin?v=1').then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); }),
-    fetch('../data/motto.json').then(r => r.json()).catch(() => null),
+    fetch('journey/church.bin?v=1').then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); }),
+    fetch('data/motto.json').then(r => r.json()).catch(() => null),
   ]);
   const len = new DataView(buf).getUint32(0, true), list = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, len)));
 
