@@ -115,6 +115,25 @@ const boot = async () => {
   window.__journey = { frame, pass, bloom, r, get ratio() { return ratio; }, get cur() { return cur; } };
 };
 
+// ---- 글자를 크게 쓰는 휴대폰에서도 겹치지 않게 ----
+// 메뉴가 두 줄이 되면 한 줄에 맞추고, 메뉴의 실제 높이를 잰 뒤, 글이 메뉴에 닿으면 그 장면의 글자만 조금씩 줄입니다
+const head = $('body > header'), stage = $('.stage');
+const fit = () => {
+  const menu = head.querySelector('nav'), rows = () => menu.offsetHeight > menu.firstElementChild.offsetHeight * 1.5;
+  head.style.removeProperty('--nk');
+  for (let k = .95; rows() && k > .63; k -= .05) head.style.setProperty('--nk', k.toFixed(2));
+  root.style.setProperty('--hh', head.offsetHeight + 'px');
+  const flat = root.classList.contains('flat');
+  for (const { el } of chapters) {
+    el.style.removeProperty('--k');
+    if (flat) continue;
+    const room = stage.clientHeight - parseFloat(getComputedStyle(el).bottom) - head.offsetHeight - 12;
+    for (let k = .95; el.offsetHeight > room && k > .58; k -= .05) el.style.setProperty('--k', k.toFixed(2));
+  }
+};
+fit(); document.fonts.ready.then(fit);
+{ const ro = new ResizeObserver(fit); [head, stage, $('.ch .next')].forEach(e => ro.observe(e)); }
+
 // ---- 글과 단추 ----
 const dots = $$('#steps a'), btn = $('#play');
 const words = () => {
@@ -136,4 +155,4 @@ $('#start').onclick = () => play(true);
 dots.forEach((d, i) => { d.onclick = e => { e.preventDefault(); play(false); goTo(chapters[i].at); }; });
 addEventListener('scroll', words, { passive: true }); addEventListener('resize', words);
 words();
-boot().catch(e => { console.error(e); root.classList.add('flat'); });
+boot().catch(e => { console.error(e); root.classList.add('flat'); fit(); });
